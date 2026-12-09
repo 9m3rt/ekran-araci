@@ -1,0 +1,7 @@
+out/
+sonuc/
+app/
+app.tar.gz
+listapps.txt
+.env.*
+flow.yaml
